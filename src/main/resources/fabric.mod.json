@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "punchy",
+  "version": "1.0.0",
+  "name": "Punchy",
+  "description": "One-key performance profiles for low-end hardware: render distance, particles, clouds, shadows and framerate in a single toggle.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.punchy.PunchyMod"
+    ],
+    "client": [
+      "com.example.punchy.PunchyClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
